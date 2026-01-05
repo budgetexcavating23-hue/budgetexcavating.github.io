@@ -1,12 +1,90 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>My Excavating Business</title>
+<meta charset="UTF-8">
+<title>Budget Excavating</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f2f2f2;
+}
+header {
+  background: #000;
+  color: white;
+  padding: 50px 20px;
+  text-align: center;
+}
+header h1 {
+  font-size: 40px;
+}
+header p {
+  color: #ff8c00;
+}
+.section {
+  padding: 40px 20px;
+  text-align: center;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+.box {
+  background: #111;
+  color: white;
+  padding: 40px 20px;
+  border-bottom: 6px solid #ff8c00;
+}
+footer {
+  background: #000;
+  color: #aaa;
+  padding: 15px;
+  text-align: center;
+}
+</style>
 </head>
+
 <body>
 
-<h1>My Excavating Business</h1>
-<p>Professional Excavation Services</p>
+<header>
+  <h1>Budget Excavating</h1>
+  <p>Professional Excavation Services</p>
+  <p>Office: 778-552-4820 | Onsite: 778-954-8004</p>
+</header>
+
+<div class="section">
+  <h2>Our Equipment</h2>
+  <div class="grid">
+    <div class="box">Mini Excavator</div>
+    <div class="box">Mid-Size Excavator</div>
+    <div class="box">Large Excavator</div>
+    <div class="box">Skid Steer</div>
+    <div class="box">Loader</div>
+    <div class="box">Attachments</div>
+  </div>
+</div>
+
+<div class="section">
+  <h2>Why Choose Us</h2>
+  <p>
+    10+ years in business • Licensed operators • 6 machine sizes • 3000+ jobs completed
+  </p>
+</div>
+
+<div class="section">
+  <h2>Contact</h2>
+  <p>Office: 778-552-4820</p>
+  <p>Onsite: 778-954-8004</p>
+  <p>Email: info@budgetexcavating.ca</p>
+</div>
+
+<footer>
+  © Budget Excavating
+</footer>
 
 </body>
 </html>
